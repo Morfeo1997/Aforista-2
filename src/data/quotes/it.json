@@ -180,140 +180,140 @@
     	{
         	"id": 21,
         	"author": "Platón",
-        	"quote": "No son los ojos los que ven, sino lo que nosotros vemos por medio de los ojos",
+        	"quote": "Non sono gli occhi a vedere, ma ciò che noi vediamo attraverso gli occhi.",
 			"topics": ["filosofia"]
     	},
 
     	{
         	"id": 22,
         	"author": "Platón",
-        	"quote": "El hombre sabio querrá estar siempre con el que es mejor que él",
+        	"quote": "L'uomo saggio vorrà essere sempre con chi è migliore di lui.",
 			"topics": ["filosofia", "sabiduria"]
     	},
 
     	{
         	"id": 23,
         	"author": "Platón",
-        	"quote": "Debemos buscar para nuestros males una causa que no sea Dios",
+        	"quote": "Dobbiamo cercare per i nostri mali una causa che non sia Dio.",
 			"topics": ["filosofia", "dios"]
     	},
 
     	{
         	"id": 24,
         	"author": "Platón",
-        	"quote": "Ninguna causa humana merece tal ansiedad",
+        	"quote": "Nessuna causa umana merita tale ansia.",
 			"topics": ["filosofia", "ansiedad"]
     	},
 
     	{
         	"id": 25,
         	"author": "Platón",
-        	"quote": "Buscando el bien de nuestros semejantes encontraremos el nuestro",
+        	"quote": "Cercando il bene dei nostri simili troveremo il nostro.",
 			"topics": ["filosofia", "vida"]
     	},
 
     	{
         	"id": 26,
         	"author": "Platón",
-        	"quote": "De noche, especialmente, es hermoso creer en la luz",
+        	"quote": "Di notte, specialmente, è bello credere nella luce.",
 			"topics": ["filosofia", "esperanza"]
     	},
 
     	{
         	"id": 27,
         	"author": "Platón",
-        	"quote": "El objetivo de la educación es la virtud y la meta de convertirse en un buen ciudadano",
+        	"quote": "L'obiettivo dell'educazione è la virtù e la meta di diventare un buon cittadino.",
 			"topics": ["filosofia", "educación"]
     	},
 
     	{
         	"id": 28,
         	"author": "Platón",
-        	"quote": "Existen tres clases de hombres: amantes de la sabiduría, amantes del honor, y amantes de la ganancia",
+        	"quote": "Esistono tre tipi di uomini: amanti della saggezza, amanti dell'onore e amanti del guadagno.",
 			"topics": ["filosofia", "vida"]
     	},
 
     	{
         	"id": 29,
         	"author": "Platón",
-        	"quote": "El amor es sentir que el ser sagrado late dentro del ser querido",
+        	"quote": "L'amore è sentire che l'essere sacro batte dentro l'essere amato.",
 			"topics": ["filosofia", "amor"]
     	},
 
     	{
         	"id": 30,
         	"author": "Platón",
-        	"quote": "Los estados son como los hombres, nacen de sus mismos rasgos",
+        	"quote": "Gli stati sono come gli uomini, nascono dai loro stessi tratti.",
 			"topics": ["filosofia"]
     	},
 
     	{
         	"id": 31,
         	"author": "Platón",
-        	"quote": "Las piedras más grandes no pueden quedar bien asentadas sin contar con las más pequeñas",
+        	"quote": "Le pietre più grandi non possono essere ben posate senza quelle più piccole.",
 			"topics": ["filosofia", "vida"]
     	},
 
     	{
         	"id": 32,
         	"author": "Platón",
-        	"quote": "La honestidad suele generar menos ganancias que la mentira",
+        	"quote": "L'onestà tende a generare meno guadagni della menzogna.",
 			"topics": ["filosofia", "verdad"]
     	},
 
     	{
         	"id": 33,
         	"author": "Platón",
-        	"quote": "Nunca hay desanimar a nadie que continuamente hace progresos, no importa lo lento que vaya",
+        	"quote": "Non bisogna mai scoraggiare qualcuno che fa progressi continuamente, non importa quanto lentamente vada.",
 			"topics": ["filosofia", "vida"]
     	},
 
     	{
         	"id": 34,
         	"author": "Platón",
-        	"quote": "Cualquier hombre puede fácilmente hacer daño, pero no todos los hombres pueden hacer el bien a otro",
+        	"quote": "Qualsiasi uomo può facilmente fare del male, ma non tutti gli uomini possono fare del bene a un altro.",
 			"topics": ["filosofia", "bondad"]
     	},
 
     	{
         	"id": 35,
         	"author": "Platón",
-        	"quote": "El hombre inteligente habla con autoridad cuando dirige su propia vida",
+        	"quote": "L'uomo intelligente parla con autorità quando dirige la propria vita.",
 			"topics": ["filosofia", "vida"]
     	},
 
     	{
         	"id": 36,
         	"author": "Platón",
-        	"quote": "Las buenas acciones nos dan fuerza a nosotros mismos e inspiran las buenas acciones de los demás",
+        	"quote": "Le buone azioni ci danno forza e ispirano le buone azioni degli altri.",
 			"topics": ["filosofia", "vida", "bondad"]
     	},
 
     	{
         	"id": 37,
         	"author": "Platón",
-        	"quote": "Cuando un hombre no se sacrifica por sus ideas, o no valen nada estas o no vale nada el hombre",
+        	"quote": "Quando un uomo non si sacrifica per le sue idee, o queste non valgono nulla o l'uomo non vale nulla.",
 			"topics": ["filosofia", "verdad"]
     	},
 
     	{
         	"id": 38,
         	"author": "Platón",
-        	"quote": "Si el semblante de la virtud pudiera verse, enamoraría a todos",
+        	"quote": "Se il volto della virtù potesse essere visto, innamorerebbe tutti.",
 			"topics": ["filosofia"]
     	},
 
     	{
         	"id": 39,
         	"author": "Platón",
-        	"quote": "Podemos perdonar fácilmente a un niño que tiene miedo de la oscuridad; la verdadera tragedia de la vida es cuando los hombres tienen miedo de la luz",
+        	"quote": "Possiamo perdonare facilmente un bambino che ha paura del buio; la vera tragedia della vita è quando gli uomini hanno paura della luce.",
 			"topics": ["filosofia", "miedo"]
     	},
 
     	{
         	"id": 40,
         	"author": "Platón",
-        	"quote": "Cuando una multitud ejerce la autoridad, es más cruel aún que los tiranos",
+        	"quote": "Quando una folla esercita l'autorità, è ancora più crudele dei tiranni.",
 			"topics": ["filosofia", "democracia"]
     	},
 
