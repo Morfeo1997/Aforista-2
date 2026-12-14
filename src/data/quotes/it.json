@@ -1454,6 +1454,186 @@
        "author": "Charles Darwin",
        "quote": "Las matemáticas parecen dotar a uno de un nuevo sentido.",
        "topics": ["ciencia"]
+     },
+     {
+       "id": 211,
+       "author": "Copérnico",
+       "quote": "La natura non fa mai nulla di superfluo, nulla di inutile, e sa trarre molteplici effetti da una sola causa.",
+       "topics": ["ciencia", "naturaleza"]
+     },
+     {
+       "id": 212,
+       "author": "Copérnico",
+       "quote": "Non sono così innamorato delle mie opinioni da ignorare ciò che gli altri possono pensare al riguardo.",
+       "topics": ["ciencia"]
+     },
+     {
+       "id": 213,
+       "author": "Copérnico",
+       "quote": "Sapere che sappiamo ciò che sappiamo e sapere che non sappiamo ciò che non sappiamo, questo è il vero sapere.",
+       "topics": ["ciencia", "sabiduria"]
+     },
+     {
+       "id": 214,
+       "author": "Copérnico",
+       "quote": "In primo luogo, dobbiamo sapere che l'universo è sferico.",
+       "topics": ["ciencia"]
+     },
+     {
+       "id": 215,
+       "author": "Copérnico",
+       "quote": "L'oceano avvolge la Terra e riempie i suoi abissi più profondi.",
+       "topics": ["ciencia", "tierra"]
+     },
+     {
+       "id": 216,
+       "author": "Copérnico",
+       "quote": "Come seduto su un trono reale, il Sole governa la famiglia di pianeti che ruotano attorno a lui.",
+       "topics": ["ciencia", "sol"]
+     },
+     {
+       "id": 217,
+       "author": "Copérnico",
+       "quote": "Nel mezzo di tutto c'è il Sole. Beh, chi in questo bellissimo tempio metterebbe questa lampada in un altro posto migliore, da cui si potrebbe illuminare tutto?",
+       "topics": ["ciencia", "sol"]
+     },
+     {
+       "id": 218,
+       "author": "Copérnico",
+       "quote": "Il movimento della Terra da solo basta per spiegare tante apparenti disuguaglianze nei cieli.",
+       "topics": ["ciencia", "tierra"]
+     },
+     {
+       "id": 219,
+       "author": "Copérnico",
+       "quote": "La matematica è scritta per i matematici.",
+       "topics": ["ciencia", "matematicas"]
+     },
+     {
+       "id": 220,
+       "author": "Copérnico",
+       "quote": "La terra insieme alle sue acque circostanti deve, in effetti, avere una forma tale da rivelare la sua ombra, poiché eclissa la luna con l'arco di un cerchio perfetto.",
+       "topics": ["ciencia", "tierra"]
+     },
+     {
+       "id": 221,
+       "author": "Copérnico",
+       "quote": "Poiché il sole rimane fermo, ciò che appare come movimento del sole è in realtà dovuto più al movimento della terra.",
+       "topics": ["ciencia", "tierra"]
+     },
+     {
+       "id": 222,
+       "author": "Copérnico",
+       "quote": "Vicino al sole c'è il centro dell'universo.",
+       "topics": ["ciencia", "sol"]
+     },
+     {
+       "id": 223,
+       "author": "Copérnico",
+       "quote": "Di tutte le cose visibili, la più alta è il cielo delle stelle fisse.",
+       "topics": ["ciencia"]
+     },
+     {
+       "id": 224,
+       "author": "Copérnico",
+       "quote": "È possibile che le cose che sto dicendo ora siano oscure, ma si chiariranno nel posto che gli spetta.",
+       "topics": ["ciencia", "futuro"]
+     },
+     {
+       "id": 225,
+       "author": "Copérnico",
+       "quote": "Conoscere le opere potenti di Dio, comprendere la sua saggezza, maestà e potere; per apprezzare, in misura, il meraviglioso funzionamento delle sue leggi, sicuramente tutto questo deve essere un modo di adorazione piacevole e accettabile per l'Altissimo, per il quale l'ignoranza non può essere più gradita della conoscenza.",
+       "topics": ["ciencia", "dios"]
+     },
+     {
+       "id": 226,
+       "author": "Copérnico",
+       "quote": "Ogni luce ha la sua ombra, e ogni ombra ha una mattina successiva.",
+       "topics": ["ciencia", "esperanza"]
+     },
+     {
+       "id": 227,
+       "author": "Copérnico",
+       "quote": "L'Universo è stato forgiato per noi da un Creatore supremo, buono e ordinato.",
+       "topics": ["ciencia", "dios"]
+     },
+     {
+       "id": 228,
+       "author": "Copérnico",
+       "quote": "Trismegisto lo chiama un \"Dio visibile\"; Elettra di Sofocle, \"ciò che contempla tutte le cose\".  E così il sole, come se riposasse su un trono regale, governa la famiglia di stelle che gli ruotano attorno.",
+       "topics": ["ciencia", "sol"]
+     },
+     {
+       "id": 229,
+       "author": "Copérnico",
+       "quote": "Le nazioni non si rovinano per un solo atto di violenza, ma in modo graduale e quasi impercettibile per la svalutazione della loro moneta circolante, attraverso la sua eccessiva quantità.",
+       "topics": ["ciencia", "inflación"]
+     },
+     {
+       "id": 230,
+       "author": "Copérnico",
+       "quote": "La massa enorme della terra in realtà si riduce all'insignificanza rispetto alle dimensioni dei cieli.",
+       "topics": ["ciencia", "tierra"]
+     },
+     {
+       "id": 231,
+       "author": "Copérnico",
+       "quote": "Perché cosa potrebbe essere più bello dei cieli che contengono tutte le cose belle.",
+       "topics": ["ciencia", "universo"]
+     },
+     {
+       "id": 232,
+       "author": "Copérnico",
+       "quote": "Sono consapevole che le idee di un filosofo non sono soggette al giudizio delle persone ordinarie, perché il suo sforzo è cercare la verità in tutte le cose, nella misura in cui la ragione umana lo permette Dio.",
+       "topics": ["ciencia", "filosofia", "verdad"]
+     },
+     {
+       "id": 233,
+       "author": "Copérnico",
+       "quote": "In tanti e così importanti modi, quindi, i pianeti testimoniano la mobilità della terra.",
+       "topics": ["ciencia", "tierra", "universo"]
+     },
+     {
+       "id": 234,
+       "author": "Copérnico",
+       "quote": "Il disprezzo a causa della novità e della non convenzionalità della mia opinione quasi mi ha indotto ad abbandonare completamente il lavoro che avevo intrapreso.",
+       "topics": ["ciencia", "critica"]
+     },
+     {
+       "id": 235,
+       "author": "Copérnico",
+       "quote": "L'astronomia è scritta per gli astronomi.  Per loro il mio lavoro sembrerà anche, a meno che non mi sbagli, di fare qualche contributo.",
+       "topics": ["ciencia", "tierra", "astronomia"]
+     },
+     {
+       "id": 236,
+       "author": "Copérnico",
+       "quote": "In mezzo a tutto dimora il sole.",
+       "topics": ["ciencia", "universo", "sol"]
+     },
+     {
+       "id": 237,
+       "author": "Copérnico",
+       "quote": "È dovere di un astronomo comporre la storia dei movimenti celesti attraverso uno studio accurato e esperto.",
+       "topics": ["ciencia", "astronomia"]
+     },
+     {
+       "id": 238,
+       "author": "Copérnico",
+       "quote": "Per un viaggiatore che va da qualsiasi luogo verso nord, quel polo della rotazione giornaliera sale gradualmente più in alto, mentre il polo opposto scende di una quantità uguale.",
+       "topics": ["ciencia", "tierra"]
+     },
+     {
+       "id": 239,
+       "author": "Copérnico",
+       "quote": "Le vere leggi non possono essere raggiunte mediante l'uso della ragione; e a partire da quelle supposizioni, i movimenti possono essere calcolati correttamente, sia per il futuro che per il passato.",
+       "topics": ["ciencia", "verdad"]
+     },
+     {
+       "id": 240,
+       "author": "Copérnico",
+       "quote": "Il apparente movimento retrogrado e diretto dei pianeti non deriva dal loro movimento, ma dalla Terra.",
+       "topics": ["ciencia", "tierra"]
      }
 
 
