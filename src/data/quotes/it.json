@@ -1634,6 +1634,366 @@
        "author": "Copérnico",
        "quote": "Il apparente movimento retrogrado e diretto dei pianeti non deriva dal loro movimento, ma dalla Terra.",
        "topics": ["ciencia", "tierra"]
+     },
+     {
+       "id": 241,
+       "author": "Isaac Newton",
+       "quote": "Per ogni azione si oppone sempre una reazione uguale.",
+       "topics": ["ciencia", "fisica"]
+     },
+     {
+       "id": 242,
+       "author": "Isaac Newton",
+       "quote": "La gravità spiega i movimenti dei pianeti, ma non può spiegare chi mette in movimento i pianeti.",
+       "topics": ["ciencia", "fisica", "universo"]
+     },
+     {
+       "id": 243,
+       "author": "Isaac Newton",
+       "quote": "Posso calcolare il movimento dei corpi celesti, ma non la follia della gente.",
+       "topics": ["ciencia", "sociedad"]
+     },
+     {
+       "id": 244,
+       "author": "Isaac Newton",
+       "quote": "Bisogna fare le regole, non seguirle.",
+       "topics": ["ciencia", "leyes"]
+     },
+     {
+       "id": 245,
+       "author": "Isaac Newton",
+       "quote": "La natura si compiace della semplicità.  E la natura non è sciocca.",
+       "topics": ["ciencia", "naturaleza"]
+     },
+     {
+       "id": 246,
+       "author": "Isaac Newton",
+       "quote": "È il peso, non il numero di esperimenti, quello che deve essere considerato.",
+       "topics": ["ciencia"]
+     },
+     {
+       "id": 247,
+       "author": "Isaac Newton",
+       "quote": "Vivi la tua vita come un'esclamazione invece di una spiegazione.",
+       "topics": ["ciencia", "vida"]
+     },
+     {
+       "id": 248,
+       "author": "Isaac Newton",
+       "quote": "Ogni forza esercitata su un corpo è direttamente proporzionale all'accelerazione che sperimenterà.",
+       "topics": ["ciencia", "fisica"]
+     },
+     {
+       "id": 249,
+       "author": "Isaac Newton",
+       "quote": "La natura è veramente coerente e confortevole con se stessa.",
+       "topics": ["ciencia", "naturaleza"]
+     },
+     {
+       "id": 250,
+       "author": "Isaac Newton",
+       "quote": "L'unità nella varietà, e la varietà nell'unità è la legge suprema dell'universo.",
+       "topics": ["ciencia", "universo"]
+     },
+     {
+       "id": 251,
+       "author": "Isaac Newton",
+       "quote": "Per me non c'è mai stata una maggiore fonte di onore terreno della distinzione collegata ai progressi nella scienza.",
+       "topics": ["ciencia"]
+     },
+     {
+       "id": 252,
+       "author": "Isaac Newton",
+       "quote": "Quello a cui nessuno piace, di solito non piace a nessuno.",
+       "topics": ["ciencia", "sociedad"]
+     },
+     {
+       "id": 253,
+       "author": "Isaac Newton",
+       "quote": "Non c'è filosofia più sublime di quella conosciuta con il nome di sacra scrittura.",
+       "topics": ["ciencia", "filosofia", "religión"]
+     },
+     {
+       "id": 254,
+       "author": "Isaac Newton",
+       "quote": "Coloro che intraprendono la ricerca della pietra filosofale, secondo le loro stesse norme, saranno obbligati a una vita rigorosa e religiosa.",
+       "topics": ["ciencia", "religión"]
+     },
+     {
+       "id": 255,
+       "author": "Isaac Newton",
+       "quote": "Più tempo e dedizione si spendono nell'adorazione di falsi dei, meno tempo si ha per pensare al vero.",
+       "topics": ["ciencia", "religión", "dios"]
+     },
+     {
+       "id": 256,
+       "author": "Isaac Newton",
+       "quote": "Ci sono più indicazioni sicure di validità nella Bibbia che in qualsiasi storia profana.",
+       "topics": ["ciencia", "religión"]
+     },
+     {
+       "id": 257,
+       "author": "Isaac Newton",
+       "quote": "Se gli altri pensassero con la stessa intensità con cui l'ho fatto io, otterrebbero risultati simili.",
+       "topics": ["ciencia"]
+     },
+     {
+       "id": 258,
+       "author": "Isaac Newton",
+       "quote": "Le ipotesi non devono essere considerate nella filosofia sperimentale.",
+       "topics": ["ciencia", "filosofia"]
+     },
+     {
+       "id": 259,
+       "author": "Isaac Newton",
+       "quote": "Le mie scoperte sono state possibili perché sono state la risposta alle preghiere.",
+       "topics": ["ciencia", "religión", "dios"]
+     },
+     {
+       "id": 260,
+       "author": "Isaac Newton",
+       "quote": "Dio è ovunque, i pensieri delle menti sono da qualche parte, e tutti i corpi occupano uno spazio.",
+       "topics": ["ciencia", "dios"]
+     },
+     {
+       "id": 261,
+       "author": "Isaac Newton",
+       "quote": "Non si può esistere senza essere in qualche modo legati allo spazio.",
+       "topics": ["ciencia", "universo"]
+     },
+     {
+       "id": 262,
+       "author": "Isaac Newton",
+       "quote": "Dio diede le profezie dell'Antico Testamento, non per soddisfare la curiosità della gente, ma affinché potessero essere interpretate secondo il modo in cui si fossero adempiute.",
+       "topics": ["ciencia", "religión", "dios"]
+     },
+     {
+       "id": 263,
+       "author": "Isaac Newton",
+       "quote": "Quando le due forze si uniscono, la loro efficienza è doppia.",
+       "topics": ["ciencia", "fisica"]
+     },
+     {
+       "id": 264,
+       "author": "Isaac Newton",
+       "quote": "Prendo il mio telescopio e osservo lo spazio, ciò che si trova a milioni di chilometri di distanza.",
+       "topics": ["ciencia", "astronomia"]
+     },
+     {
+       "id": 265,
+       "author": "Isaac Newton",
+       "quote": "Física, fai molta attenzione alla metafisica.",
+       "topics": ["ciencia", "fisica", "metafisica"]
+     },
+     {
+       "id": 266,
+       "author": "Isaac Newton",
+       "quote": "Dio ha creato tutto con le sue regole, ha incluso numero, peso e misura in tutte le cose.",
+       "topics": ["ciencia", "dios"]
+     },
+     {
+       "id": 267,
+       "author": "Isaac Newton",
+       "quote": "Il modo migliore per capire è usare buoni esempi.",
+       "topics": ["ciencia", "moral"]
+     },
+     {
+       "id": 268,
+       "author": "Isaac Newton",
+       "quote": "Nessuna persona anziana ama la matematica.",
+       "topics": ["ciencia", "matematicas"]
+     },
+     {
+       "id": 269,
+       "author": "Isaac Newton",
+       "quote": "L'ateismo è così privo di senso e odioso per l'umanità che non ha mai avuto molti sostenitori.",
+       "topics": ["ciencia", "ateismo"]
+     },
+     {
+       "id": 270,
+       "author": "Isaac Newton",
+       "quote": "Non mescolerò congetture con certezze.",
+       "topics": ["ciencia", "verdad"]
+     },
+     {
+       "id": 271,
+       "author": "Gregor Mendel",
+       "quote": "La simiente es la base de la vida y contiene en sí todo el potencial para el crecimiento y desarrollo de un organismo.",
+       "topics": ["ciencia"]
+     },
+     {
+       "id": 272,
+       "author": "Gregor Mendel",
+       "quote": "La herencia es la transmisión de características de una generación a otra, y es parte fundamental de la evolución.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 273,
+       "author": "Gregor Mendel",
+       "quote": "El estudio de la genética nos permite comprender cómo se transmiten y combinan los rasgos en una población.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 274,
+       "author": "Gregor Mendel",
+       "quote": "El estudio de los caracteres hereditarios nos ayuda a entender la variedad y diversidad de la vida.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 275,
+       "author": "Gregor Mendel",
+       "quote": "Es importante recordar que no todos los rasgos son hereditarios; existen influencias del entorno que también moldean a un organismo.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 276,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos enseña que no hay una versión 'correcta' o 'mejor' de un rasgo; todos los genotipos y fenotipos son válidos y tienen su lugar en la naturaleza.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 277,
+       "author": "Gregor Mendel",
+       "quote": "El descubrimiento de las leyes de la herencia nos ha permitido criar especies seleccionando los mejores rasgos para obtener individuos más fuertes y adecuados.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 278,
+       "author": "Gregor Mendel",
+       "quote": "Los cruzamientos entre individuos permiten revelar la presencia de genes recesivos y dominantes.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 279,
+       "author": "Gregor Mendel",
+       "quote": "La genética mendeliana nos enseña que la herencia se basa en la segregación y recombinación de alelos.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 280,
+       "author": "Gregor Mendel",
+       "quote": "Los caracteres hereditarios pueden ser influenciados por múltiples genes y factores.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 281,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos muestra cómo pequeños cambios a nivel genético pueden resultar en grandes variaciones en los rasgos de un organismo.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 282,
+       "author": "Gregor Mendel",
+       "quote": "La genética proporciona una herramienta poderosa para la medicina, permitiéndonos comprender y tratar enfermedades genéticas.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 283,
+       "author": "Gregor Mendel",
+       "quote": "Los seres vivos no son entidades aisladas, sino que están interconectados a través de la herencia y la evolución.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 284,
+       "author": "Gregor Mendel",
+       "quote": "Los estudios genéticos nos ayudan a entender y conservar la diversidad biológica.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 285,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos muestra que todos los seres vivos comparten un ancestro común.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 286,
+       "author": "Gregor Mendel",
+       "quote": "El conocimiento de la genética nos muestra que las apariencias pueden ser engañosas y que los rasgos externos no siempre reflejan la verdadera composición genética.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 287,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos enseña que la variabilidad genética es esencial para la supervivencia y adaptación de las especies.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 288,
+       "author": "Gregor Mendel",
+       "quote": "La genética no solo se limita a los seres vivos, también es aplicable a otros sistemas complejos, como la economía y las redes sociales.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 289,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos muestra que somos responsables de nuestras propias acciones, ya que nuestras elecciones pueden influir en la herencia que transmitimos a las generaciones futuras.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 290,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos recuerda que somos parte de un proceso evolutivo continuo y que nuestro propósito en la vida es contribuir al crecimiento y desarrollo de las futuras generaciones.",
+       "topics": ["ciencia", "genetica", "evolucion"]
+     },
+     {
+       "id": 291,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos enseña a respetar y valorar la diversidad, ya que cada individuo es único en su composición genética.",
+       "topics": ["ciencia", "genetica", "diversidad"]
+     },
+     {
+       "id": 292,
+       "author": "Gregor Mendel",
+       "quote": "Las leyes de Mendel son un testimonio de la belleza y elegancia de la naturaleza.",
+       "topics": ["ciencia", "genetica", "naturaleza"]
+     },
+     {
+       "id": 293,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos muestra que no hay separación entre lo vivo y lo no vivo, ya que todos los sistemas están conectados a través de la herencia y la evolución.",
+       "topics": ["ciencia", "genetica", "evolucion"]
+     },
+     {
+       "id": 294,
+       "author": "Gregor Mendel",
+       "quote": "La genética es una herramienta poderosa para la comprensión y conservación de la biodiversidad.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 295,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos permite entender cómo los cambios en los genes pueden dar lugar a enfermedades y cómo podemos prevenirlas o tratarlas.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 296,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos recuerda que no somos dueños y señores de la naturaleza, sino parte integral de ella.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 297,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos revela la enorme complejidad y belleza de la vida en todas sus manifestaciones.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 298,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos ayuda a entender y valorar la interconexión entre todos los seres vivos.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 299,
+       "author": "Gregor Mendel",
+       "quote": "La comprensión de la genética nos permite tomar decisiones informadas y éticas en temas como la modificación genética y el uso de la tecnología.",
+       "topics": ["ciencia", "genetica"]
+     },
+     {
+       "id": 300,
+       "author": "Gregor Mendel",
+       "quote": "La genética nos muestra que el futuro de la vida en la Tierra depende de nuestra capacidad de valorar y proteger la diversidad genética.",
+       "topics": ["ciencia", "genetica", "futuro"]
      }
 
 
