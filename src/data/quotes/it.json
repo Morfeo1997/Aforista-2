@@ -1994,6 +1994,366 @@
        "author": "Gregor Mendel",
        "quote": "La genetica ci mostra che il futuro della vita sulla Terra dipende dalla nostra capacità di valorizzare e proteggere la diversità genetica.",
        "topics": ["ciencia", "genetica", "futuro"]
+     },
+     {
+       "id": 301,
+       "author": "François de La Rochefoucauld",
+       "quote": "Passa con il vero amore come con i fantasmi; tutti ne parlano, ma in pochi li hanno visti.",
+       "topics": ["filosofia", "amor"]
+     },
+     {
+       "id": 302,
+       "author": "François de La Rochefoucauld",
+       "quote": "Il modo più facile per essere ingannati è credere di essere più intelligenti degli altri.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 303,
+       "author": "François de La Rochefoucauld",
+       "quote": "La solennità è un trucco del corpo per nascondere i difetti della mente.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 304,
+       "author": "François de La Rochefoucauld",
+       "quote": "Insensato, è il nome che generalmente diamo a coloro che non pensano come noi.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 305,
+       "author": "François de La Rochefoucauld",
+       "quote": "Se giudichiamo l'amore per la maggior parte dei suoi effetti, somiglia più all'odio che all'amicizia.",
+       "topics": ["filosofia", "amor"]
+     },
+     {
+       "id": 306,
+       "author": "François de La Rochefoucauld",
+       "quote": "Non c'è travestimento che possa a lungo nascondere l'amore dove c'è, né fingere dove non c'è.",
+       "topics": ["filosofia", "amor"]
+     },
+     {
+       "id": 307,
+       "author": "François de La Rochefoucauld",
+       "quote": "Non siamo mai così felici né così infelici come crediamo.",
+       "topics": ["filosofia", "felicidad"]
+     },
+     {
+       "id": 308,
+       "author": "François de La Rochefoucauld",
+       "quote": "Poniamo più interesse nel far credere agli altri che siamo felici che nel cercare di esserlo.",
+       "topics": ["filosofia", "felicidad"]
+     },
+     {
+       "id": 309,
+       "author": "François de La Rochefoucauld",
+       "quote": "La sobrietà è il culto del corpo che impedisce di abbuffarsi di cibo.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 310,
+       "author": "François de La Rochefoucauld",
+       "quote": "A volte crediamo di odiare la adulazione e ciò che odiamo è il modo di adulare.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 311,
+       "author": "François de La Rochefoucauld",
+       "quote": "La gelosia si nutre di dubbi e la verità li distrugge o li colma.",
+       "topics": ["filosofia", "envidia", "verdad"]
+     },
+     {
+       "id": 312,
+       "author": "François de La Rochefoucauld",
+       "quote": "Il silenzio è la partita più sicura per chi non si fida di sé stesso.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 313,
+       "author": "François de La Rochefoucauld",
+       "quote": "È più vergognoso diffidare degli amici che essere ingannati da loro.",
+       "topics": ["filosofia", "amistad"]
+     },
+     {
+       "id": 314,
+       "author": "François de La Rochefoucauld",
+       "quote": "Tutti si lamentano della loro memoria, ma nessuno della loro intelligenza.",
+       "topics": ["filosofia", "inteligencia"]
+     },
+     {
+       "id": 315,
+       "author": "François de La Rochefoucauld",
+       "quote": "Agli anziani piace dare buoni consigli, per consolare il fatto di non poter dare cattivi esempi.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 316,
+       "author": "François de La Rochefoucauld",
+       "quote": "Vendicarsi di un'offesa è mettersi al livello dei nemici; perdonarla è farsi superiori a loro.",
+       "topics": ["filosofia", "perdon"]
+     },
+     {
+       "id": 317,
+       "author": "François de La Rochefoucauld",
+       "quote": "Il pentimento non è tanto il rammarico per il male che abbiamo fatto quanto la paura del male che può sopraggiungerci come conseguenza.",
+       "topics": ["filosofia", "arrepentimiento"]
+     },
+     {
+       "id": 318,
+       "author": "François de La Rochefoucauld",
+       "quote": "A volte un sciocco ha talento, ma mai buon giudizio.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 319,
+       "author": "François de La Rochefoucauld",
+       "quote": "Ogni età della vita è nuova per noi; non importa quanti anni abbiamo, ci affligge ancora l'inesperienza.",
+       "topics": ["filosofia", "vida"]
+     },
+     {
+       "id": 320,
+       "author": "François de La Rochefoucauld",
+       "quote": "Il temperamento determina frequentemente il valore degli uomini e la virtù delle donne.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 321,
+       "author": "François de La Rochefoucauld",
+       "quote": "La filosofia trionfa facilmente sulle disavventure passate e future, ma le disavventure presenti trionfano sulla filosofia.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 322,
+       "author": "François de La Rochefoucauld",
+       "quote": "La durata delle nostre passioni dipende così poco da noi come la durata della nostra vita.",
+       "topics": ["filosofia", "pasión"]
+     },
+     {
+       "id": 323,
+       "author": "François de La Rochefoucauld",
+       "quote":"Le passioni generano spesso altre che sono le loro contrarie: l'avidità produce a volte la prodigalità, e la prodigalità l'avidità; spesso siamo fermi per essere deboli, e audaci per codardia.",
+       "topics": ["filosofia", "pasión"]
+     },
+     {
+       "id": 324,
+       "author": "François de La Rochefoucauld",
+       "quote": "La adulazione è una specie di cattivo denaro, per cui la nostra vanità ci dà moneta.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 325,
+       "author": "François de La Rochefoucauld",
+       "quote": "Alcune cose false riproducono così bene la verità che sarebbe un errore di giudizio non lasciarsi ingannare da esse.",
+       "topics": ["filosofia", "verdad"]
+     },
+     {
+       "id": 326,
+       "author": "François de La Rochefoucauld",
+       "quote": "Non abbiamo pazienza con la vanità degli altri perché è offensiva per la nostra stessa vanità.",
+       "topics": ["filosofia", "vanidad"]
+     },
+     {
+       "id": 327,
+       "author": "François de La Rochefoucauld",
+       "quote": "Per avere successo dobbiamo fare tutto il possibile per sembrare di successo.",
+       "topics": ["filosofia", "exito"]
+     },
+     {
+       "id": 328,
+       "author": "François de La Rochefoucauld",
+       "quote": "Mangiare è una necessità, ma mangiare in modo intelligente è un'arte.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 329,
+       "author": "François de La Rochefoucauld",
+       "quote": "La moderazione è una qualità inventata con l'intento di limitare l'ambizione dei grandi uomini e consolare i mediocri dei loro scarsi meriti.",
+       "topics": ["filosofia", "moderación"]
+     },
+     {
+       "id": 330,
+       "author": "François de La Rochefoucauld",
+       "quote": "Quello che fa sì che gli amanti non si annoino mai di stare insieme è che passano il tempo a parlare sempre di se stessi.",
+       "topics": ["filosofia", "amor"]
+     },
+     {
+       "id": 331,
+       "author": "Michel de Montaigne",
+       "quote": "Nadie está libre de decir estupideces, lo malo es decirlas con énfasis.",
+       "topics": ["filosofia", "inteligencia"]
+     },
+     {
+       "id": 332,
+       "author": "Michel de Montaigne",
+       "quote": "El que no esté seguro de su memoria debe abstenerse de mentir.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 333,
+       "author": "Michel de Montaigne",
+       "quote": "A quienes me preguntan la razón de mis viajes les contesto que sé bien de qué huyo pero ignoro lo que busco.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 334,
+       "author": "Michel de Montaigne",
+       "quote": "La principal ocupación de mi vida consiste en pasarla lo mejor posible.",
+       "topics": ["filosofia", "vida"]
+     },
+     {
+       "id": 335,
+       "author": "Michel de Montaigne",
+       "quote": "La palabra es mitad de quien la pronuncia, mitad de quien la escucha.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 336,
+       "author": "Michel de Montaigne",
+       "quote": "Los celos son, de todas las enfermedades del espíritu, aquella a la cual más cosas sirven de alimento y ninguna de remedio.",
+       "topics": ["filosofia", "envidia"]
+     },
+     {
+       "id": 337,
+       "author": "Michel de Montaigne",
+       "quote": "El signo más cierto de la sabiduría es la serenidad constante.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 338,
+       "author": "Michel de Montaigne",
+       "quote": "Yo no me encuentro a mí mismo cuando más me busco. Me encuentro por sorpresa cuando menos lo espero.",
+       "topics": ["filosofia", "vida"]
+     },
+     {
+       "id": 339,
+       "author": "Michel de Montaigne",
+       "quote": "La prueba más clara de la sabiduría es una alegría continua.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 340,
+       "author": "Michel de Montaigne",
+       "quote": "La cobardía es la madre de la crueldad.",
+       "topics": ["filosofia", "moral"]
+     },
+     {
+       "id": 341,
+       "author": "Michel de Montaigne",
+       "quote": "La conciencia hace que nos descubramos, que nos denunciemos o nos acusemos a nosotros mismos, y a falta de testigos declara contra nosotros.",
+       "topics": ["filosofia", "moral"]
+     },
+     {
+       "id": 342,
+       "author": "Michel de Montaigne",
+       "quote": "El mejor matrimonio sería aquel que reuniese a una mujer ciega con un marido sordo.",
+       "topics": ["filosofia", "amor"]
+     },
+     {
+       "id": 343,
+       "author": "Michel de Montaigne",
+       "quote": "Cada virtud sólo necesita un hombre; pero la amistad necesita dos.",
+       "topics": ["filosofia", "amor"]
+     },
+     {
+       "id": 344,
+       "author": "Michel de Montaigne",
+       "quote": "Las arrugas del espíritu nos hacen más viejos que las de la cara.",
+       "topics": ["filosofia"]
+     },
+     {
+       "id": 345,
+       "author": "Michel de Montaigne",
+       "quote": "Para juzgar cosas grandes y nobles, es necesario poseer un alma igual de grande y noble.",
+       "topics": ["filosofia", "alma"]
+     },
+     {
+       "id": 346,
+       "author": "Michel de Montaigne",
+       "quote": "La verdadera libertad consiste en el dominio absoluto de sí mismo.",
+       "topics": ["filosofia", "libertad"]
+     },
+     {
+       "id": 347,
+       "author": "Michel de Montaigne",
+       "quote": "La confianza en la bondad ajena es testimonio no pequeño de la propia bondad.",
+       "topics": ["filosofia", "bondad"]
+     },
+     {
+       "id": 348,
+       "author": "Michel de Montaigne",
+       "quote": "El hombre sabio no lo es en todas las cosas.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 349,
+       "author": "Michel de Montaigne",
+       "quote": "Soledad: Un instante de plenitud.",
+       "topics": ["filosofia", "soledad"]
+     },
+     {
+       "id": 350,
+       "author": "Michel de Montaigne",
+       "quote": "Prohibir algo es despertar el deseo.",
+       "topics": ["filosofia", "prohibicion"]
+     },
+     {
+       "id": 351,
+       "author": "Michel de Montaigne",
+       "quote": "El matrimonio es como una jaula; uno ve a los pájaros desesperados por entrar, y a los que están dentro igualmente desesperados por salir.",
+       "topics": ["filosofia", "amor"]
+     },
+     {
+       "id": 352,
+       "author": "Michel de Montaigne",
+       "quote": "Cien veces al día burlamos nuestros propios defectos censurándolos en los demás.",
+       "topics": ["filosofia", "vida"]
+     },
+     {
+       "id": 353,
+       "author": "Michel de Montaigne",
+       "quote": "Si no acaba con la guerra, no es una victoria.",
+       "topics": ["filosofia", "guerra"]
+     },
+     {
+       "id": 354,
+       "author": "Michel de Montaigne",
+       "quote": "Mil rutas se apartan del fin elegido, pero hay una que llega a él.",
+       "topics": ["filosofia", "metas"]
+     },
+     {
+       "id": 355,
+       "author": "Michel de Montaigne",
+       "quote": "Encuentro tanta diferencia entre yo y yo mismo como entre yo y los demás.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 356,
+       "author": "Michel de Montaigne",
+       "quote": "Saber mucho da ocasión de dudar más.",
+       "topics": ["filosofia", "sabiduria"]
+     },
+     {
+       "id": 357,
+       "author": "Michel de Montaigne",
+       "quote": "Los libros son el mejor viático que he encontrado para este humano viaje.",
+       "topics": ["filosofia", "libros"]
+     },
+     {
+       "id": 358,
+       "author": "Michel de Montaigne",
+       "quote": "Los juegos infantiles no son tales juegos, sino sus más serias actividades.",
+       "topics": ["filosofia", "juegos", "infancia"]
+     },
+     {
+       "id": 359,
+       "author": "Michel de Montaigne",
+       "quote": "La muerte no os concierne ni vivo ni muerto: vivo, porque sois; muerto porque ya no sois.",
+       "topics": ["filosofia", "vida"]
+     },
+     {
+       "id": 360,
+       "author": "Michel de Montaigne",
+       "quote": "El cobarde sólo amenaza cuando está a salvo.",
+       "topics": ["filosofia", "cobardia"]
      }
 
 
